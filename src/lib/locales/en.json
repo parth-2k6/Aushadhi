@@ -1,0 +1,48 @@
+
+{
+  "appName": "Aushadhi",
+  "tagline": "A Digital Health Initiative for Punjab",
+  "language": "Language",
+  "login": {
+    "title": "Welcome Back",
+    "description": "Select your role to sign in to your dashboard.",
+    "emailLabel": "Email",
+    "emailPlaceholder": "name@example.com",
+    "passwordLabel": "Password",
+    "roleLabel": "Role",
+    "loginButton": "Login",
+    "symptomCheckerLink": "Feeling unwell? Check your symptoms"
+  },
+  "roles": {
+    "patient": "Patient",
+    "doctor": "Doctor",
+    "pharmacy": "Pharmacy Staff",
+    "admin": "Admin"
+  },
+  "header": {
+    "logout": "Logout",
+    "dashboard": "Dashboard"
+  },
+  "dashboards": {
+    "admin": "Admin Dashboard",
+    "doctor": "Doctor Dashboard",
+    "patient": "Patient Dashboard",
+    "pharmacy": "Pharmacy Dashboard"
+  },
+  "symptomChecker": {
+    "title": "AI Symptom Checker",
+    "description": "Describe your symptoms, and our AI will provide possible conditions and advice. This is not a substitute for professional medical advice.",
+    "symptomsLabel": "Your Symptoms",
+    "symptomsPlaceholder": "e.g., headache, fever, cough",
+    "ageLabel": "Your Age",
+    "genderLabel": "Your Gender",
+    "genderMale": "Male",
+    "genderFemale": "Female",
+    "genderOther": "Other",
+    "submitButton": "Check Symptoms",
+    "loading": "Analyzing your symptoms...",
+    "resultsTitle": "AI Analysis Result",
+    "possibleConditions": "Possible Conditions",
+    "advice": "Advice"
+  }
+}

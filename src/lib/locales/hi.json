@@ -1,0 +1,48 @@
+
+{
+  "appName": " औषधि",
+  "tagline": "पंजाब के लिए एक डिजिटल स्वास्थ्य पहल",
+  "language": "भाषा",
+  "login": {
+    "title": "वापसी पर स्वागत है",
+    "description": "अपने डैशबोर्ड में साइन इन करने के लिए अपनी भूमिका चुनें।",
+    "emailLabel": "ईमेल",
+    "emailPlaceholder": "नाम@उदाहरण.कॉम",
+    "passwordLabel": "पासवर्ड",
+    "roleLabel": "भूमिका",
+    "loginButton": "लॉग इन करें",
+    "symptomCheckerLink": "अस्वस्थ महसूस कर रहे हैं? अपने लक्षणों की जाँच करें"
+  },
+  "roles": {
+    "patient": "मरीज़",
+    "doctor": "डॉक्टर",
+    "pharmacy": "फार्मेसी स्टाफ",
+    "admin": "एडमिन"
+  },
+  "header": {
+    "logout": "लॉग आउट",
+    "dashboard": "डैशबोर्ड"
+  },
+  "dashboards": {
+    "admin": "एडमिन डैशबोर्ड",
+    "doctor": "डॉक्टर डैशबोर्ड",
+    "patient": "मरीज़ डैशबोर्ड",
+    "pharmacy": "फार्मेसी डैशबोर्ड"
+  },
+  "symptomChecker": {
+    "title": "एआई लक्षण चेकर",
+    "description": "अपने लक्षणों का वर्णन करें, और हमारा एआई संभावित स्थितियों और सलाह प्रदान करेगा। यह पेशेवर चिकित्सा सलाह का विकल्प नहीं है।",
+    "symptomsLabel": "आपके लक्षण",
+    "symptomsPlaceholder": "जैसे, सिरदर्द, बुखार, खांसी",
+    "ageLabel": "आपकी उम्र",
+    "genderLabel": "आपका लिंग",
+    "genderMale": "पुरुष",
+    "genderFemale": "महिला",
+    "genderOther": "अन्य",
+    "submitButton": "लक्षणों की जाँच करें",
+    "loading": "आपके लक्षणों का विश्लेषण हो रहा है...",
+    "resultsTitle": "एआई विश्लेषण परिणाम",
+    "possibleConditions": "संभावित स्थितियाँ",
+    "advice": "सलाह"
+  }
+}
