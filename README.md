@@ -10,7 +10,7 @@ Key Features
 - Appointment status is tracked in real time.
 - SMS notifications sent as reminders (for users without internet).
 
-2. Offline Digital Health Records
+2. Offline Digital Health Records ( Pending )
 - Store and access medical history, prescriptions, and reports.
 - Works offline and syncs automatically when connected.
 - QR-based patient ID for fast retrieval.
@@ -35,10 +35,8 @@ Why This Matters
 
 Tech Stack
 
-- Frontend: Firebase Studio (HTML + JS)
+- Frontend: TypeScript , ShadCN UI
 - Backend: Firebase Firestore + Firebase Authentication + Firebase Functions
-- Notifications: Firebase Cloud Messaging (FCM) + SMS Fallback (Twilio API)
-- Data Sync: IndexedDB for offline support
 - AI Component: Client-side lightweight symptom database
 
 Future Roadmap
