@@ -1,0 +1,48 @@
+
+{
+  "appName": "ਔਸ਼ਧੀ",
+  "tagline": "ਪੰਜਾਬ ਲਈ ਇੱਕ ਡਿਜੀਟਲ ਸਿਹਤ ਪਹਿਲ",
+  "language": "ਭਾਸ਼ਾ",
+  "login": {
+    "title": "ਜੀ ਆਇਆਂ ਨੂੰ",
+    "description": "ਆਪਣੇ ਡੈਸ਼ਬੋਰਡ ਵਿੱਚ ਸਾਈਨ ਇਨ ਕਰਨ ਲਈ ਆਪਣੀ ਭੂਮਿਕਾ ਚੁਣੋ।",
+    "emailLabel": "ਈਮੇਲ",
+    "emailPlaceholder": "ਨਾਮ@ਉਦਾਹਰਨ.ਕਾਮ",
+    "passwordLabel": "ਪਾਸਵਰਡ",
+    "roleLabel": "ਭੂਮਿਕਾ",
+    "loginButton": "ਲਾਗਿਨ ਕਰੋ",
+    "symptomCheckerLink": "ਬਿਮਾਰ ਮਹਿਸੂਸ ਕਰ ਰਹੇ ਹੋ? ਆਪਣੇ ਲੱਛਣਾਂ ਦੀ ਜਾਂਚ ਕਰੋ"
+  },
+  "roles": {
+    "patient": "ਮਰੀਜ਼",
+    "doctor": "ਡਾਕਟਰ",
+    "pharmacy": "ਫਾਰਮੇਸੀ ਸਟਾਫ",
+    "admin": "ਪ੍ਰਬੰਧਕ"
+  },
+  "header": {
+    "logout": "ਲਾਗ ਆਊਟ",
+    "dashboard": "ਡੈਸ਼ਬੋਰਡ"
+  },
+  "dashboards": {
+    "admin": "ਪ੍ਰਬੰਧਕ ਡੈਸ਼ਬੋਰਡ",
+    "doctor": "ਡਾਕਟਰ ਡੈਸ਼ਬੋਰਡ",
+    "patient": "ਮਰੀਜ਼ ਡੈਸ਼ਬੋਰਡ",
+    "pharmacy": "ਫਾਰਮੇਸੀ ਡੈਸ਼ਬੋਰਡ"
+  },
+  "symptomChecker": {
+    "title": "ਏਆਈ ਲੱਛਣ ਜਾਂਚਕਰਤਾ",
+    "description": "ਆਪਣੇ ਲੱਛਣਾਂ ਦਾ ਵਰਣਨ ਕਰੋ, ਅਤੇ ਸਾਡਾ ਏਆਈ ਸੰਭਾਵਿਤ ਸਥਿਤੀਆਂ ਅਤੇ ਸਲਾਹ ਪ੍ਰਦਾਨ ਕਰੇਗਾ। ਇਹ ਪੇਸ਼ੇਵਰ ਡਾਕਟਰੀ ਸਲਾਹ ਦਾ ਬਦਲ ਨਹੀਂ ਹੈ।",
+    "symptomsLabel": "ਤੁਹਾਡੇ ਲੱਛਣ",
+    "symptomsPlaceholder": "ਜਿਵੇਂ, ਸਿਰ ਦਰਦ, ਬੁਖਾਰ, ਖੰਘ",
+    "ageLabel": "ਤੁਹਾਡੀ ਉਮਰ",
+    "genderLabel": "ਤੁਹਾਡਾ ਲਿੰਗ",
+    "genderMale": "ਮਰਦ",
+    "genderFemale": "ਔਰਤ",
+    "genderOther": "ਹੋਰ",
+    "submitButton": "ਲੱਛਣਾਂ ਦੀ ਜਾਂਚ ਕਰੋ",
+    "loading": "ਤੁਹਾਡੇ ਲੱਛਣਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ...",
+    "resultsTitle": "ਏਆਈ ਵਿਸ਼ਲੇਸ਼ਣ ਨਤੀਜਾ",
+    "possibleConditions": "ਸੰਭਾਵਿਤ ਹਾਲਾਤ",
+    "advice": "ਸਲਾਹ"
+  }
+}
